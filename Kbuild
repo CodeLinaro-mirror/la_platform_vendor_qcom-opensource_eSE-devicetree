@@ -37,6 +37,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_SHIKRA),y)
 dtbo-y += shikra-ese.dtbo
+dtbo-y += shikra-iq-ese.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_BOURTZI),y)
